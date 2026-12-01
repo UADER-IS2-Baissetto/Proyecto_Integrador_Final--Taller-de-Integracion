@@ -92,7 +92,7 @@ body {
     align-items: center;
 }
 
-.login button {
+.login button , .login a {
     border-radius: 20px;
     width: 90%;
     font-size: 20px;

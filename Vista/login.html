@@ -3,6 +3,7 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
+    <meta name="referrer" content="origin">
     <title>Iniciar sesión | Amargo y Dulce</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -12,6 +13,7 @@
           crossorigin="anonymous">
 
     <link rel="stylesheet" href="estilo.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 
 <body>
@@ -69,11 +71,11 @@
         <h1 class="text-center lobster fw-bold">Login</h1>
 
         <div class="row mt-3 align-items-center">
-            <div class="col-3">
+            <div class="col-xl-3 col-3">
                 <img class="totem img-fluid" src="Assets/totem.png">
             </div>
 
-            <div class="col lobster">
+            <div class="col-xl col lobster">
                 <div class="card login">
                     <div class="card-body">
                         <form id="form-login">
@@ -104,11 +106,21 @@
                             <div id="mensaje-login" class="text-center mb-3" role="alert"></div>
 
                             <div class="row justify-content-around text-center mb-2">
-                                <div class="col">
-                                    <button type="button" class="btn btn-dark text-white" disabled>
-                                        <img src="Assets/image-removebg-preview.png">
-                                        Continuar con Google
-                                    </button>
+                                <div class="col mb-3 d-flex justify-content-center">
+                                    <div id="g_id_onload"
+                                        data-client_id="525321896197-cc4nvfgrbsb0dvhpnge0vv7qovvd372u.apps.googleusercontent.com"
+                                        data-callback="handleGoogleLogin"
+                                        data-auto_prompt="false">
+                                    </div>
+
+                                    <div class="g_id_signin"
+                                        data-type="standard"
+                                        data-size="large"
+                                        data-theme="outline"
+                                        data-text="signin_with"
+                                        data-shape="rectangular"
+                                        data-logo_alignment="left">
+                                    </div>
                                 </div>
 
                                 <div class="col">
@@ -119,7 +131,7 @@
 
                                 <div class="w-100 mt-3"></div>
 
-                                <div class="col">
+                                <div class="col mb-3">
                                     <button type="button" class="btn btn-dark text-white"
                                             id="continuar-visitante">
                                         Continuar como visitante
@@ -137,7 +149,7 @@
                 </div>
             </div>
 
-            <div class="col-3">
+            <div class="col-xl-3 col-3">
                 <img class="totem volteado img-fluid" src="Assets/totem.png">
             </div>
         </div>
